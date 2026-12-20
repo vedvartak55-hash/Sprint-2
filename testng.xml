@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="QA Store Automation Suite">
+  <test name="QA Store Regression Tests">
+    <classes>
+      <class name="com.qastore.tests.HomePageTest"/>
+      <class name="com.qastore.tests.NavigationTest"/>
+      <class name="com.qastore.tests.LoginTest"/>
+      <class name="com.qastore.tests.ProductTest"/>
+      <class name="com.qastore.tests.CartTest"/>
+    </classes>
+  </test>
+</suite>
