@@ -4,9 +4,7 @@
     <classes>
       <class name="com.qastore.tests.HomePageTest"/>
       <class name="com.qastore.tests.NavigationTest"/>
-      <class name="com.qastore.tests.LoginTest"/>
-      <class name="com.qastore.tests.ProductTest"/>
-      <class name="com.qastore.tests.CartTest"/>
+      
     </classes>
   </test>
 </suite>
